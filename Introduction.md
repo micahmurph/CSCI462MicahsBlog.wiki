@@ -1,2 +1,2 @@
 Welcome to the CSCI462MicahsBlog wiki!
-Hi there!  My name is Micah Murphy and I am very excited to learn about software engineering and be a part of this class this semester.
+Hi there!  My name is Micah Murphy.  I am a Computer Information Systems major and Data Science minor with an interest in data analytics.  I have 25 years of professional experience in event planning and execution, and currently work full time as a florist.  I am looking forward to a great experience with FOSS and to be a part of this class this semester.
