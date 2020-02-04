@@ -1,1 +1,1 @@
-The [oldest issue](https://github.com/openfoodfoundation/openfoodnetwork/issues/511 (target="_blank")) in the Open Food Network repository is related to Amazon servers and a signature needed for the server to run properly.  
+The <a href="https://github.com/openfoodfoundation/openfoodnetwork/issues/511" target="_blank">oldest issue</a> in the Open Food Network repository is related to Amazon servers and a signature needed for the server to run properly.  
