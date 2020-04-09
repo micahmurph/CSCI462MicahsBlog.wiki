@@ -1,0 +1,1 @@
+On 19 February, I attended [Charleston Women Supporting NASA](https://www.meetup.com/Charleston-Women-In-Tech/events/267999843/) put on by Charleston Women in Tech at the Clemson Graduate Center in North Charleston.  
