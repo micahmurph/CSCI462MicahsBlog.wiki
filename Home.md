@@ -1,1 +1,1 @@
-Welcome to the CSCI462MicahsBlog wiki!
+Welcome to the CSCI462MicahsBlog wiki!  I am a senior Computer Information Systems major at the College of Charleston with big dreams of becoming a business analyst and taking over the IT world....or at least a little piece of it. My technical interests include data analytics and the use of models to make predictions about the behavior of data and cybersecurity. I currently work as a florist and live with my husband, five year old daughter, and two very handsome German Shepherds in Charleston.  
